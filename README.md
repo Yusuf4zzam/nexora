@@ -4,7 +4,8 @@ A front-end portfolio project: an admin console for running an online store, cov
 
 > **This is a demo, not a production system.** The mock backend stores everything in your browser, "authentication" is simulated, and there are no real users, payments or emails. See [The mock backend](#the-mock-backend) and [Known limitations](#known-limitations).
 
-- **Live demo:** _not deployed yet._ Run it locally, it takes about a minute ([Getting started](#getting-started)).
+- **Live demo:** https://nexora-commerce-dashboard.vercel.app (hosted on Vercel). Sign in with one of the [demo accounts](#demo-accounts). The mock backend lives in your own browser, so changes you make are private to you and a different browser starts from fresh seed data. To run it locally instead, see [Getting started](#getting-started).
+- **Source:** https://github.com/Yusuf4zzam/nexora
 - **Languages:** English and Arabic (full right-to-left layout), light and dark themes.
 
 ## Screenshots
