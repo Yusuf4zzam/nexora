@@ -60,8 +60,9 @@ export function LoginPage() {
         </FormField>
 
         <FormField id="password" label={t('auth.password')} error={errors.password}>
-          <div className="relative">
-            <Input {...fieldAria('password', errors.password)} type={showPassword ? 'text' : 'password'} autoComplete="current-password" dir="ltr" className="pe-10 text-start" {...register('password')} />
+          {/* dir="ltr" matches the input itself, so the toggle and its padding always sit on the right, also in Arabic. */}
+          <div className="relative" dir="ltr">
+            <Input {...fieldAria('password', errors.password)} type={showPassword ? 'text' : 'password'} autoComplete="current-password" dir="ltr" className="pe-10 text-start" placeholder={t('auth.passwordPlaceholder')} {...register('password')} />
             <button
               type="button"
               onClick={() => setShowPassword((v) => !v)}
