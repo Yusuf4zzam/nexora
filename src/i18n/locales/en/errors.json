@@ -1,0 +1,22 @@
+{
+  "unknown_error": "Something unexpected happened. Please try again.",
+  "network_error": "Network error. Check your connection and try again.",
+  "unauthenticated": "Your session has expired. Please sign in again.",
+  "forbidden": "You don't have permission to do that.",
+  "not_found": "We couldn't find what you were looking for.",
+  "validation_error": "Some fields are invalid. Please review and try again.",
+  "conflict": "This conflicts with existing data.",
+  "invalid_credentials": "Incorrect email or password.",
+  "account_suspended": "This account has been suspended.",
+  "invite_pending": "This invitation hasn't been accepted yet.",
+  "invalid_transition": "That status change isn't allowed for this order.",
+  "internal_error": "Something went wrong on our side. Please try again.",
+  "simulated_failure": "Simulated server failure (demo tools are on).",
+  "storage_full": "Browser storage is full. Reset the demo data in Settings.",
+  "forbiddenTitle": "You don't have access to this page",
+  "forbiddenDescription": "Your role doesn't include this area. Ask an owner or admin if you think this is a mistake.",
+  "notFoundTitle": "Page not found",
+  "notFoundDescription": "The page you're looking for doesn't exist or has been moved.",
+  "mockApiTitle": "The demo API couldn't start.",
+  "mockApiBody": "Nexora runs its mock backend in a service worker. Open the app in a regular browser window (Chrome, Edge, Firefox or Safari) and make sure service workers aren't blocked."
+}

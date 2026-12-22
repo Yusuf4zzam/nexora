@@ -1,0 +1,55 @@
+{
+  "title": "لوحة التحكم",
+  "welcome": "مرحبًا بعودتك يا {{name}}. إليك أداء أعمالك.",
+  "other": "أخرى",
+  "previousPeriod": "الفترة السابقة",
+  "metric": { "revenue": "الإيرادات", "orders": "الطلبات" },
+  "range": { "label": "النطاق الزمني", "7d": "آخر 7 أيام", "30d": "آخر 30 يومًا", "90d": "آخر 90 يومًا", "12m": "آخر 12 شهرًا" },
+  "kpi": { "revenue": "إجمالي الإيرادات", "orders": "إجمالي الطلبات", "customers": "إجمالي العملاء", "conversion": "معدل التحويل" },
+  "salesOverview": {
+    "title": "نظرة عامة على المبيعات",
+    "description": "الإيرادات مقارنة بالفترة السابقة",
+    "metric": "مقياس الرسم البياني",
+    "summary": "رسم خطي لـ{{metric}} من {{from}} إلى {{to}}. الإجمالي: {{total}}."
+  },
+  "categories": {
+    "title": "الإيرادات حسب الفئة",
+    "description": "مبيعات المنتجات قبل الضريبة والشحن",
+    "empty": "لا توجد مبيعات في هذه الفترة",
+    "center": "مبيعات المنتجات",
+    "aria": "رسم دائري للإيرادات حسب الفئة: {{list}}."
+  },
+  "recentOrders": { "title": "أحدث الطلبات" },
+  "topProducts": {
+    "title": "المنتجات الأكثر مبيعًا",
+    "description": "مرتبة حسب الإيرادات في هذه الفترة",
+    "empty": "لا توجد مبيعات في هذه الفترة",
+    "sold_zero": "لم يُبع شيء",
+    "sold_one": "بيعت وحدة",
+    "sold_two": "بيعت وحدتان",
+    "sold_few": "بيعت {{n}} وحدات",
+    "sold_many": "بيعت {{n}} وحدة",
+    "sold_other": "بيعت {{n}} وحدة"
+  },
+  "lowStock": {
+    "title": "تنبيهات انخفاض المخزون",
+    "description": "النسخ التي وصلت إلى حد إعادة الطلب أو أقل",
+    "empty": "كل المنتجات متوفرة بكميات جيدة",
+    "emptyHint": "لا توجد نسخة وصلت إلى حد إعادة الطلب.",
+    "left": "متبقٍ {{left}} · إعادة الطلب عند {{reorder}}"
+  },
+  "activity": {
+    "title": "النشاط الأخير",
+    "description": "ما قام به فريقك مؤخرًا",
+    "empty": "لا يوجد نشاط بعد",
+    "order_status": "{{actor}} غيّر حالة الطلب {{subject}} إلى {{detail}}",
+    "product_created": "{{actor}} أضاف المنتج {{subject}}",
+    "product_updated": "{{actor}} حدّث {{subject}}",
+    "product_deleted": "{{actor}} حذف {{subject}}",
+    "stock_adjusted": "{{actor}} عدّل مخزون {{subject}} ({{detail}})",
+    "team_invited": "{{actor}} دعا {{subject}} بدور {{detail}}",
+    "team_role_changed": "{{actor}} غيّر دور {{subject}} إلى {{detail}}",
+    "team_removed": "{{actor}} أزال {{subject}} من الفريق",
+    "settings_updated": "{{actor}} حدّث إعدادات المتجر"
+  }
+}

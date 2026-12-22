@@ -1,0 +1,19 @@
+{
+  "title": "Customers",
+  "description": "Understand who buys, how often and how much.",
+  "searchPlaceholder": "Search by name or email…",
+  "segmentsLabel": "Customer segments",
+  "segment": { "vip": "VIP", "loyal": "Loyal", "new": "New", "at_risk": "At risk", "regular": "Regular" },
+  "columns": { "customer": "Customer", "location": "Location", "segment": "Segment", "orders": "Orders", "spent": "Total spent", "lastOrder": "Last order" },
+  "filters": { "country": "Filter by country", "allCountries": "All countries" },
+  "empty": { "title": "No customers found", "body": "Try a different search or segment." },
+  "backToCustomers": "Back to customers",
+  "since": "Customer since {{date}}",
+  "stats": { "spent": "Total spent", "orders": "Orders", "aov": "Average order value", "last": "Last order" },
+  "spendByMonth": "Spending by month",
+  "spendAria": "Bar chart of spending by month: {{list}}.",
+  "noSpend": "No purchases yet",
+  "history": "Purchase history",
+  "noOrders": "This customer hasn't ordered yet",
+  "showingLatest": "Showing the latest {{shown}} of {{total}} orders."
+}

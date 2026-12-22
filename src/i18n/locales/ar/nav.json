@@ -1,0 +1,26 @@
+{
+  "primary": "التنقل الرئيسي",
+  "skip": "تخطَّ إلى المحتوى",
+  "workspace": "مساحة العمل",
+  "dashboard": "لوحة التحكم",
+  "orders": "الطلبات",
+  "products": "المنتجات",
+  "inventory": "المخزون",
+  "customers": "العملاء",
+  "analytics": "التحليلات",
+  "team": "الفريق",
+  "notifications": "الإشعارات",
+  "settings": "الإعدادات",
+  "profile": "ملفي الشخصي",
+  "groups": {
+    "overview": "نظرة عامة",
+    "commerce": "التجارة",
+    "insights": "الرؤى",
+    "workspace": "مساحة العمل"
+  },
+  "openMenu": "فتح قائمة التنقل",
+  "accountMenu": "قائمة الحساب",
+  "collapse": "طيّ الشريط الجانبي",
+  "expand": "توسيع الشريط الجانبي",
+  "demoNote": "مساحة تجريبية · البيانات محفوظة في متصفحك"
+}

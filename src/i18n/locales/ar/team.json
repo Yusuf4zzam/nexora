@@ -1,0 +1,61 @@
+{
+  "title": "الفريق والصلاحيات",
+  "description": "ادعُ زملاءك وتحكّم فيما يستطيع كل دور فعله.",
+  "you": "أنت",
+  "empty": "لا يوجد أعضاء في الفريق",
+  "readOnly": "يمكنك عرض الفريق، لكن المالك والمسؤولين فقط يستطيعون تعديله.",
+  "invited": "تم إرسال دعوة إلى {{name}}",
+  "updated": "تم تحديث عضو الفريق",
+  "removed": "تمت إزالة عضو الفريق",
+  "tabs": { "members": "الأعضاء", "roles": "الأدوار والصلاحيات" },
+  "columns": { "member": "العضو", "role": "الدور", "title": "المسمى الوظيفي", "lastActive": "آخر نشاط" },
+  "roles": { "owner": "المالك", "admin": "مسؤول", "manager": "مدير", "staff": "موظف" },
+  "status": { "active": "نشط", "invited": "مدعو", "suspended": "موقوف" },
+  "rowActions": "إجراءات {{name}}",
+  "changeRole": "تغيير الدور إلى",
+  "suspend": "إيقاف الوصول",
+  "reactivate": "إعادة تفعيل الوصول",
+  "remove": "إزالة من الفريق",
+  "removeConfirm": {
+    "title": "إزالة {{name}}؟",
+    "body": "سيفقد وصوله فورًا وسيتم تسجيل خروجه من كل الأجهزة.",
+    "action": "إزالة العضو"
+  },
+  "invite": {
+    "button": "دعوة عضو",
+    "title": "دعوة زميل",
+    "description": "سيصله بريد للانضمام إلى مساحة العمل. (تجريبي: لا يُرسل بريد فعلي.)",
+    "name": "الاسم الكامل",
+    "role": "الدور",
+    "roleHint": "يمكنك تعيين أدوار أدنى من دورك فقط.",
+    "submit": "إرسال الدعوة",
+    "sending": "جارٍ الإرسال…"
+  },
+  "matrix": {
+    "title": "الأدوار والصلاحيات",
+    "description": "ما يستطيع كل دور فعله. تُطبَّق هذه القواعد في كل صفحة وكل طلب إلى الخادم.",
+    "permission": "الصلاحية",
+    "allowed": "مسموح",
+    "denied": "غير مسموح",
+    "groups": { "dashboard": "لوحة التحكم", "orders": "الطلبات", "products": "المنتجات", "inventory": "المخزون", "customers": "العملاء", "analytics": "التحليلات", "team": "الفريق", "settings": "الإعدادات" },
+    "perms": {
+      "dashboard.view": "عرض لوحة التحكم",
+      "orders.view": "عرض الطلبات",
+      "orders.update": "تحديث حالة الطلب",
+      "orders.export": "تصدير الطلبات",
+      "products.view": "عرض المنتجات",
+      "products.create": "إنشاء المنتجات",
+      "products.edit": "تعديل المنتجات",
+      "products.delete": "حذف المنتجات",
+      "inventory.view": "عرض المخزون",
+      "inventory.adjust": "تعديل المخزون",
+      "customers.view": "عرض العملاء",
+      "analytics.view": "عرض التحليلات",
+      "analytics.export": "تصدير التقارير",
+      "team.view": "عرض الفريق",
+      "team.manage": "دعوة الأعضاء وإدارتهم",
+      "settings.general": "تعديل إعدادات المتجر",
+      "settings.reset": "إعادة ضبط البيانات التجريبية"
+    }
+  }
+}

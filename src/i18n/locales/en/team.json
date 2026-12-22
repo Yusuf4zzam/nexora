@@ -1,0 +1,61 @@
+{
+  "title": "Team & permissions",
+  "description": "Invite teammates and control what each role can do.",
+  "you": "you",
+  "empty": "No team members",
+  "readOnly": "You can view the team, but only owners and admins can change it.",
+  "invited": "Invitation sent to {{name}}",
+  "updated": "Team member updated",
+  "removed": "Team member removed",
+  "tabs": { "members": "Members", "roles": "Roles & permissions" },
+  "columns": { "member": "Member", "role": "Role", "title": "Job title", "lastActive": "Last active" },
+  "roles": { "owner": "Owner", "admin": "Admin", "manager": "Manager", "staff": "Staff" },
+  "status": { "active": "Active", "invited": "Invited", "suspended": "Suspended" },
+  "rowActions": "Actions for {{name}}",
+  "changeRole": "Change role to",
+  "suspend": "Suspend access",
+  "reactivate": "Reactivate access",
+  "remove": "Remove from team",
+  "removeConfirm": {
+    "title": "Remove {{name}}?",
+    "body": "They will lose access immediately and be signed out everywhere.",
+    "action": "Remove member"
+  },
+  "invite": {
+    "button": "Invite member",
+    "title": "Invite a teammate",
+    "description": "They'll receive an email to join this workspace. (Demo: no email is sent.)",
+    "name": "Full name",
+    "role": "Role",
+    "roleHint": "You can only assign roles below your own.",
+    "submit": "Send invitation",
+    "sending": "Sending…"
+  },
+  "matrix": {
+    "title": "Roles & permissions",
+    "description": "What each role can do. These rules are enforced on every page and every API call.",
+    "permission": "Permission",
+    "allowed": "Allowed",
+    "denied": "Not allowed",
+    "groups": { "dashboard": "Dashboard", "orders": "Orders", "products": "Products", "inventory": "Inventory", "customers": "Customers", "analytics": "Analytics", "team": "Team", "settings": "Settings" },
+    "perms": {
+      "dashboard.view": "View dashboard",
+      "orders.view": "View orders",
+      "orders.update": "Update order status",
+      "orders.export": "Export orders",
+      "products.view": "View products",
+      "products.create": "Create products",
+      "products.edit": "Edit products",
+      "products.delete": "Delete products",
+      "inventory.view": "View inventory",
+      "inventory.adjust": "Adjust stock",
+      "customers.view": "View customers",
+      "analytics.view": "View analytics",
+      "analytics.export": "Export reports",
+      "team.view": "View team",
+      "team.manage": "Invite and manage members",
+      "settings.general": "Edit store settings",
+      "settings.reset": "Reset demo data"
+    }
+  }
+}

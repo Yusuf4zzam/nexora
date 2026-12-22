@@ -1,0 +1,26 @@
+{
+  "primary": "Primary navigation",
+  "skip": "Skip to content",
+  "workspace": "Workspace",
+  "dashboard": "Dashboard",
+  "orders": "Orders",
+  "products": "Products",
+  "inventory": "Inventory",
+  "customers": "Customers",
+  "analytics": "Analytics",
+  "team": "Team",
+  "notifications": "Notifications",
+  "settings": "Settings",
+  "profile": "My profile",
+  "groups": {
+    "overview": "Overview",
+    "commerce": "Commerce",
+    "insights": "Insights",
+    "workspace": "Workspace"
+  },
+  "openMenu": "Open navigation menu",
+  "accountMenu": "Account menu",
+  "collapse": "Collapse sidebar",
+  "expand": "Expand sidebar",
+  "demoNote": "Demo workspace · data lives in your browser"
+}

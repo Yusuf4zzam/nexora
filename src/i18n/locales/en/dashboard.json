@@ -1,0 +1,51 @@
+{
+  "title": "Dashboard",
+  "welcome": "Welcome back, {{name}}. Here's how the business is performing.",
+  "other": "Other",
+  "previousPeriod": "Previous period",
+  "metric": { "revenue": "Revenue", "orders": "Orders" },
+  "range": { "label": "Date range", "7d": "Last 7 days", "30d": "Last 30 days", "90d": "Last 90 days", "12m": "Last 12 months" },
+  "kpi": { "revenue": "Total revenue", "orders": "Total orders", "customers": "Total customers", "conversion": "Conversion rate" },
+  "salesOverview": {
+    "title": "Sales overview",
+    "description": "Revenue compared with the previous period",
+    "metric": "Chart metric",
+    "summary": "Line chart of {{metric}} from {{from}} to {{to}}. Total: {{total}}."
+  },
+  "categories": {
+    "title": "Revenue by category",
+    "description": "Product sales, before tax and shipping",
+    "empty": "No sales in this period",
+    "center": "Product sales",
+    "aria": "Donut chart of revenue by category: {{list}}."
+  },
+  "recentOrders": { "title": "Recent orders" },
+  "topProducts": {
+    "title": "Top-selling products",
+    "description": "Ranked by revenue in this period",
+    "empty": "No sales in this period",
+    "sold_one": "{{n}} sold",
+    "sold_other": "{{n}} sold"
+  },
+  "lowStock": {
+    "title": "Low-stock alerts",
+    "description": "Variants at or below their reorder point",
+    "empty": "Everything is well stocked",
+    "emptyHint": "No variant is at or below its reorder point.",
+    "left": "{{left}} left · reorder at {{reorder}}"
+  },
+  "activity": {
+    "title": "Recent activity",
+    "description": "What your team has been doing",
+    "empty": "No activity yet",
+    "order_status": "{{actor}} marked order {{subject}} as {{detail}}",
+    "product_created": "{{actor}} added the product {{subject}}",
+    "product_updated": "{{actor}} updated {{subject}}",
+    "product_deleted": "{{actor}} deleted {{subject}}",
+    "stock_adjusted": "{{actor}} adjusted stock for {{subject}} ({{detail}})",
+    "team_invited": "{{actor}} invited {{subject}} as {{detail}}",
+    "team_role_changed": "{{actor}} changed {{subject}}'s role to {{detail}}",
+    "team_removed": "{{actor}} removed {{subject}} from the team",
+    "settings_updated": "{{actor}} updated store settings"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "title": "العملاء",
+  "description": "افهم من يشتري، وكم مرة، وبكم.",
+  "searchPlaceholder": "ابحث بالاسم أو البريد الإلكتروني…",
+  "segmentsLabel": "شرائح العملاء",
+  "segment": { "vip": "كبار العملاء", "loyal": "أوفياء", "new": "جدد", "at_risk": "معرّضون للفقد", "regular": "عاديون" },
+  "columns": { "customer": "العميل", "location": "الموقع", "segment": "الشريحة", "orders": "الطلبات", "spent": "إجمالي الإنفاق", "lastOrder": "آخر طلب" },
+  "filters": { "country": "تصفية حسب الدولة", "allCountries": "كل الدول" },
+  "empty": { "title": "لم يتم العثور على عملاء", "body": "جرّب بحثًا أو شريحة مختلفة." },
+  "backToCustomers": "العودة إلى العملاء",
+  "since": "عميل منذ {{date}}",
+  "stats": { "spent": "إجمالي الإنفاق", "orders": "الطلبات", "aov": "متوسط قيمة الطلب", "last": "آخر طلب" },
+  "spendByMonth": "الإنفاق حسب الشهر",
+  "spendAria": "رسم بياني بالأعمدة للإنفاق الشهري: {{list}}.",
+  "noSpend": "لا توجد مشتريات بعد",
+  "history": "سجل المشتريات",
+  "noOrders": "لم يقم هذا العميل بأي طلب بعد",
+  "showingLatest": "عرض أحدث {{shown}} من أصل {{total}} طلبًا."
+}

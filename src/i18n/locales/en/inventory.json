@@ -1,0 +1,47 @@
+{
+  "title": "Inventory",
+  "description": "Monitor stock levels, adjust quantities and audit every movement.",
+  "adjusted": "Stock updated",
+  "searchPlaceholder": "Search product, variant or SKU…",
+  "status": { "in_stock": "In stock", "low": "Low stock", "out": "Out of stock" },
+  "summary": {
+    "units": "Units on hand",
+    "skus_one": "{{n}} variant tracked",
+    "skus_other": "{{n}} variants tracked",
+    "value": "Inventory value",
+    "valueHint": "At cost price",
+    "low": "Low stock",
+    "out": "Out of stock"
+  },
+  "tabs": { "levels": "Stock levels", "history": "Movement history" },
+  "filters": { "status": "Filter by stock status", "allStatuses": "All stock levels" },
+  "columns": { "product": "Product", "onHand": "On hand", "reorder": "Reorder at", "value": "Value" },
+  "empty": { "title": "No variants match", "body": "Try a different search or clear the filters." },
+  "movement": { "initial": "Opening stock", "sale": "Sale", "restock": "Restock", "adjustment": "Adjustment", "return": "Return", "damage": "Damage / loss" },
+  "history": {
+    "when": "When",
+    "type": "Type",
+    "change": "Change",
+    "balance": "Balance",
+    "reason": "Reason",
+    "allTypes": "All movement types",
+    "searchPlaceholder": "Search product, SKU or reason…",
+    "empty": "No movements found"
+  },
+  "adjust": {
+    "button": "Adjust",
+    "for": "Adjust stock for {{name}}",
+    "title": "Adjust stock",
+    "description": "Changes are recorded in the movement history.",
+    "current": "In stock",
+    "action": "Action",
+    "modes": { "add": "Add", "remove": "Remove", "set": "Set to" },
+    "quantity": "Quantity",
+    "reason": "Reason",
+    "reasons": { "restock": "Restock", "cycle_count": "Cycle count", "damaged": "Damaged / lost", "returned": "Customer return", "other": "Other" },
+    "note": "Note",
+    "notePlaceholder": "e.g. Supplier shipment PO-2411",
+    "newLevel": "New stock level",
+    "submit": "Update stock"
+  }
+}

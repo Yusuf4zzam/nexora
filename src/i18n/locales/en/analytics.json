@@ -1,0 +1,52 @@
+{
+  "title": "Analytics & reports",
+  "description": "Revenue trends, sales performance, product ranking and customer growth.",
+  "empty": "No sales in this period",
+  "showing": "Showing {{from}} – {{to}} · compared with {{prevFrom}} – {{prevTo}}",
+  "previousRevenue": "Previous period revenue",
+  "metric": { "revenue": "Revenue", "orders": "Orders" },
+  "range": { "label": "Date range", "7d": "7 days", "30d": "30 days", "90d": "90 days", "12m": "12 months", "custom": "Custom", "from": "Start date", "to": "End date" },
+  "granularity": { "label": "Group by", "auto": "Auto", "day": "Daily", "week": "Weekly", "month": "Monthly" },
+  "summary": { "revenue": "Revenue", "orders": "Orders", "aov": "Avg. order value", "units": "Units sold", "newCustomers": "New customers" },
+  "trend": {
+    "title": "Revenue trend",
+    "description": "Dashed line shows the previous period",
+    "aria": "Line chart of {{metric}} from {{from}} to {{to}}."
+  },
+  "tabs": { "sales": "Sales performance", "products": "Product performance", "customers": "Customer acquisition" },
+  "sales": {
+    "channel": "Channel",
+    "byChannel": "Revenue by channel",
+    "byChannelHint": "Where your sales come from",
+    "channelAria": "Bar chart of revenue by channel: {{list}}.",
+    "byCategory": "Revenue by category",
+    "byCategoryHint": "Product sales share"
+  },
+  "products": {
+    "title": "Top products",
+    "description": "Ranked by revenue, with profit after product cost",
+    "product": "Product",
+    "units": "Units",
+    "orders": "Orders",
+    "profit": "Profit",
+    "margin": "Margin"
+  },
+  "acquisition": {
+    "title": "Orders from new vs returning customers",
+    "description_one": "{{n}} new customer joined in this period",
+    "description_other": "{{n}} new customers joined in this period",
+    "aria": "Chart of new and returning customer orders. {{n}} new customers in total.",
+    "firstOrders": "First orders",
+    "returningOrders": "Returning orders",
+    "newCustomers": "New customers",
+    "countries": "Customers by country",
+    "countriesHint": "Top markets by customer count"
+  },
+  "export": {
+    "button": "Export report",
+    "trend": "Revenue trend (CSV)",
+    "channels": "Sales channels (CSV)",
+    "products": "Product performance (CSV)",
+    "acquisition": "Customer acquisition (CSV)"
+  }
+}

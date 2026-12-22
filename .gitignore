@@ -1,0 +1,22 @@
+node_modules
+dist
+*.local
+test-results
+playwright-report
+.DS_Store
+
+# Environment files and secrets (this app needs none; keep it that way)
+.env
+.env.*
+!.env.example
+
+# Vercel local link/config
+.vercel
+
+# Generated / editor / OS files
+coverage
+*.tsbuildinfo
+*.log
+.idea
+.vscode
+Thumbs.db

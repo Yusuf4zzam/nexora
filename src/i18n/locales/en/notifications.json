@@ -1,0 +1,15 @@
+{
+  "title": "Notifications",
+  "description": "Stock alerts, new orders and team updates.",
+  "openLabel": "Notifications, {{n}} unread",
+  "markAllRead": "Mark all read",
+  "viewAll": "View all notifications",
+  "empty": "You're all caught up.",
+  "unread": "Unread",
+  "filterAll": "All",
+  "filterUnread": "Unread",
+  "emptyUnread": "No unread notifications.",
+  "markRead": "Mark as read",
+  "failed": "Couldn't load notifications",
+  "view": "View details"
+}
